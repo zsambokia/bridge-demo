@@ -1,0 +1,24 @@
+schema_version: "1.0"
+
+project:
+  id: bridge-demo
+  name: Bridge Demo
+
+repository:
+  provider: github
+  full_name: zsambokia/bridge-demo
+  default_branch: main
+  integration_branch: main
+
+paths:
+  agents: AGENTS.md
+  constitution: docs/constitution/CONSTITUTION.md
+  execution_workflow: docs/workflows/EVIDENCE_DRIVEN_SPRINT.md
+  handoff_contract: docs/contracts/HANDOFF_EXECUTION_CONTRACT.md
+  roadmap: docs/roadmap/ROADMAP.md
+  primary_current_state: docs/akb/CURRENT_STATE.md
+
+release_gates:
+  repository_wide:
+    - id: python-runtime
+      command: python --version
