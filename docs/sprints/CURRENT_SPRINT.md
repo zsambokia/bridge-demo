@@ -1,6 +1,7 @@
-# Bridge Demo Bootstrap Acceptance
+# Bridge Demo Sprint 2
 
-**Status: APPROVED FOR CODEX EXECUTION**
+**Status: IMPLEMENTED — PENDING PRODUCT OWNER REVIEW**
 
-Validate the repository through the canonical AI Bridge Project Registry and
-Context bootstrap path.
+Scope: `bridge:bridge-demo:sprint:71f1d36b-0833-400f-927a-6583d0fc607d`.
+The approved Factory Development scope delivers the full `Mesél az erdő`
+Django admin implementation and its release evidence.

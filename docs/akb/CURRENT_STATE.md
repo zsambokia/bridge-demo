@@ -1,7 +1,7 @@
 # Current State
 
-Bridge Demo has a static Project Definition and the governance documents
-required for canonical bootstrap validation.
-
-The Project Registry integration acceptance records this repository revision as
-an independently versioned Project Context source.
+Bridge Demo now contains the `Mesél az erdő` Django admin application. The
+`stories` app owns `Character` and `Story`, its initial migration, a repeatable
+sample-data seed command, and admin integration at `/admin/`. The Factory
+Development acceptance evidence is stored under `docs/evidence/` using the
+approved Sprint 2 scope identifier.

@@ -1,0 +1,16 @@
+{
+  "scope_id": "bridge:bridge-demo:sprint:71f1d36b-0833-400f-927a-6583d0fc607d",
+  "scope_hash": "595d1e4c48d0341e276cde3a62ae449e3d18f0ea8931a931f4b43e8c17a80a66",
+  "baseline": "781b032c4b70913eb7f577f87601700d450de058",
+  "factory_development_mode": true,
+  "checks": [
+    {"name": "django check", "result": "pass"},
+    {"name": "migration drift check", "result": "pass"},
+    {"name": "migrations", "result": "pass"},
+    {"name": "automated tests", "result": "pass", "tests": 4},
+    {"name": "idempotent seed", "result": "pass"},
+    {"name": "authenticated admin runtime smoke", "result": "pass"}
+  ],
+  "lint_formatter_typecheck": "not configured by this repository",
+  "external_deployment": "not configured by the approved project context"
+}
